@@ -1,0 +1,28 @@
+plugins {
+    id("com.android.application") version "8.5.2"
+    id("org.jetbrains.kotlin.android") version "2.0.20"
+}
+
+android {
+    namespace = "dev.boduarelabs.spowny"
+    compileSdk = 34
+
+    defaultConfig {
+        applicationId = "dev.boduarelabs.spowny"
+        minSdk = 26
+        targetSdk = 34
+        versionCode = 1
+        versionName = "0.1.0"
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+        }
+    }
+}
+
+dependencies {
+    implementation("androidx.appcompat:appcompat:1.7.0")
+    testImplementation("junit:junit:4.13.2")
+}
