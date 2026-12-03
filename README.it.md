@@ -45,6 +45,14 @@ L'audio Spotify è protetto: nessuno lo scarica direttamente e SPOWNY
 non finge il contrario. Una corrispondenza YouTube sbagliata mostra
 il suo titolo — la scarti, mai un file spacciato per un altro brano.
 
+## Monterey su Mac Pro 2013 (Trashcan): TIPS e WORKAROUND
+
+Pensato per questo Mac: **Mac Pro 2013 (MacPro6,1, Trashcan) — Xeon 6-core, 64 GB di RAM, doppia AMD FirePro D500 — con macOS Monterey (12.x)**, l'ultimo macOS ufficiale per questa macchina. Catalina resta supportata: sotto trovi note aggiuntive per Monterey.
+
+- **PC su Monterey**: `python -m venv .venv && source .venv/bin/activate && pip install -e "pc[dev]"` con Python python.org Intel; i test girano senza rete.
+- **Android**: compila con Android Studio (versione che supporta ancora Monterey — include già Java/JBR, niente JDK da installare).
+- **WORKAROUND iOS**: per `ios/` serve Xcode (max 14.2 su Monterey): ok per sideload personale, le API nuovissime mancano — in alternativa usa la versione `pc/`.
+
 ## Licenza
 
 MIT — vedi `LICENSE`.
