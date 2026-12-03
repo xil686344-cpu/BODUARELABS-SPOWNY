@@ -1,0 +1,15 @@
+name: pc
+on: [push]
+jobs:
+  pytest:
+    runs-on: macos-14
+    concurrency:
+      group: spowny-pc
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e "pc[dev]"
+      - run: cd pc && pytest -q
