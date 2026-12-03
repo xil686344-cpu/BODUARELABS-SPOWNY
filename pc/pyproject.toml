@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spowny"
+version = "0.1.0"
+description = "Spowny: playlist e brani da Spotify/YouTube, tutto in locale"
+requires-python = ">=3.11"
+dependencies = [
+  "yt-dlp>=8",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+spowny = "spowny.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["pc"]
+include = ["spowny*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
